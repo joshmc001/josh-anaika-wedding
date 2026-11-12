@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Josh & Anaika//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:josh-anaika-wedding-20270109@invitation
+DTSTAMP:20261105T000000Z
+DTSTART:20270109T053000Z
+DTEND:20270109T073000Z
+SUMMARY:Wedding of Josh & Anaika
+LOCATION:St. Thomas Marthoma Church\, Karukachal
+DESCRIPTION:Holy Matrimony at 11.00 AM. Reception & lunch to follow at St. Ignatius Jacobite Syrian Church Parish Hall\, Pongamthanam.
+URL:https://maps.app.goo.gl/us2h1tJripyCARht6
+END:VEVENT
+END:VCALENDAR
