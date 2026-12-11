@@ -660,13 +660,12 @@
     window.addEventListener('resize', rebuildGallery);
     rebuildGallery();
 
-    /* photos named images/photo-1.jpg, photo-2.jpg and so on appear by themselves, in number order */
+    /* photos named images/photo-1.jpg, photo-2.jpg and so on appear by themselves after the save-the-date, in number order */
     var loadPhoto = function (n) {
       if (n > MAX_PHOTOS) return;
       var img = new Image();
       img.alt = 'Josh and Anaika';
       img.onload = function () {
-        if (n === 1) gallery.innerHTML = ''; // the first real photo replaces the placeholders
         var fig = document.createElement('figure');
         fig.className = 'photo';
         fig.appendChild(img);
